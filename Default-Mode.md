@@ -1,0 +1,1 @@
+# How to use the Web interface in default mode 

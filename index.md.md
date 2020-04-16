@@ -1,0 +1,20 @@
+
+# The structure for the wiki pages
+
+* [Home](home)
+* [Installation](INSTALLATION AND USE)
+* [Saffron approach](Saffron approach)
+    * [Term extraction](Term extraction)
+    * [Taxonomy construction](Taxonomy construction)
+* [Getting started]()
+    * [Usage modes](modes)
+        * [Web interface](WEB INTERFACE USER MANUAL)
+           * [View mode](Term extraction)
+           * [Review mode](Review mode)
+        * [Command-line interface](Term extraction)
+    * [Settings](modes)
+        * [Default](Default Mode)
+        * [Advanced](Advanced Mode)
+* [Saffron architecture]()
+* [Saffron roadmap]()
+* [Contributor guide]()

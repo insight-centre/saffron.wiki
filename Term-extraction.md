@@ -1,0 +1,1 @@
+# Term extraction step in the Web interface
