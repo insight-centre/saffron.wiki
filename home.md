@@ -13,9 +13,6 @@ There are two ways of using Saffron:
 
 The present Wiki describes how to install Saffron, how to use the Web interface and the different capabilities of the tool, as well as the vocabulary related to the domain, the approach and scientific methods it follows.
 
-[[_TOC_]]
-
-
 
 ## 1.  [**INSTALLATION**](installation)
 
