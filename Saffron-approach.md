@@ -62,11 +62,6 @@ It is needed for each corpus to test and analyse the performance of different pa
 
  ## 2. Taxonomy Construction Algorithm
 
-** Note**
-
-
- -> **done copy-paste of report**
-     (include BACKGROUND KNOWLEDGE: -> voc:  what is a taxonomy, a root, a parent, a child, a relation, where does terms fit here)
 
 The goal of Taxonomy Construction is to **organise a series of terms into a taxonomy structure** where the root is the most general term within the term set and all branches are specifications from that general term. The notion of ‘general term’ and ‘specific term’ may vary from one taxonomy to another. In classical taxonomies, generality and specificity relations are characterised by relations of hyponymy and hypernymy. However, such relations could also be of type part-of or any other relation relevant to a given domain. 
 
