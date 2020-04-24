@@ -3,9 +3,9 @@
 
 This section describes how to run Saffron term extraction and taxonomy construction steps through the web interface, as well as how to customize the configuration in the advanced mode.
 
-   ### 2.1. **Main process**(Default-Mode)
+   ### 2.1. [**Main process**](Default-Mode)
 
-   ### 2.2. **Advanced Mode**(Advanced-Mode)
+   ### 2.2. [**Advanced Mode**](Advanced-Mode)
 
    ### 2.3.  [**Review Mode**](Review-mode)
 
