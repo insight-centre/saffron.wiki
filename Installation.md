@@ -1,4 +1,4 @@
-The same information is available in the [README.md] (https://gitlab.insight-centre.org/johmcc/saffron/blob/fedeff854daeb95cd85edabfddd8a13ce5bb344f/README.md) document of the repository.
+The same information is available in the [README.md] (https://github.com/insight-centre/saffron/blob/master/README.md) document of the repository.
 
 ## Installation
 ------------
