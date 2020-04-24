@@ -1,4 +1,4 @@
-   # 2.2.  **Review Mode**
+   # 2.3.  **Review Mode**
 
 <div align="justify"> Once the analysis is performed, the created taxonomy of terms is displayed under the form of a graph, showing larger nodes for terms with the highest Saffron score, and darker color as the number of the descendants of the term is increasing . The page  also lists the terms extracted by Saffron ordered by score (in descending order) on a  right panel called "Top Topics".
 <br\><br\>
