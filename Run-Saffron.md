@@ -33,4 +33,4 @@ It is then possible to run Saffron in the default mode by clicking "Go", or to s
    ### a.  [**Term Extraction**](run-saffron#a-term-extraction) 
 
 
-   #### b.  [**Taxonomy Construction**](run-saffron#b-taxonomy-construction)
+   ### b.  [**Taxonomy Construction**](run-saffron#b-taxonomy-construction)
