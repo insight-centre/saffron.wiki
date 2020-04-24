@@ -14,11 +14,11 @@ There are two ways of using Saffron:
 The present Wiki describes how to install Saffron, how to use the Web interface and the different capabilities of the tool, as well as the vocabulary related to the domain, the approach and scientific methods it follows.
 
 
-## 1.  [**INSTALLATION**](installation)
+## 1.  [**INSTALLATION**](Installation-and-Running)
 
 
-## 2.  [**WEB INTERFACE USER MANUAL**](WEB-INTERFACE-USER-MANUAL)
+## 2.  [**WEB INTERFACE USER MANUAL**](Web-Interface-User-Manual)
 
 
-## 3.  [**SAFFRON APPROACH**](saffron-approach)
+## 3.  [**SAFFRON APPROACH**](Saffron-Approach)
 
