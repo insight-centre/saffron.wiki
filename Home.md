@@ -8,7 +8,7 @@ Saffron is a tool for providing multi-stage analysis of text corpora by means of
 
 There are two ways of using Saffron:
 - through the Web interface
-- by command line, using the API described in [https://github.com/insight-centre/saffron/blob/master/web/README.md] and the configuration formats described in [https://github.com/insight-centre/saffron/blob/master/FORMATS.md]
+- by command line, using the API described in [README.md](https://github.com/insight-centre/saffron/blob/master/web/README.md) and the configuration formats described in [FORMATS.md](https://github.com/insight-centre/saffron/blob/master/FORMATS.md)
 
 
 The present Wiki describes how to install Saffron, how to use the Web interface and the different capabilities of the tool, as well as the vocabulary related to the domain, the approach and scientific methods it follows.
