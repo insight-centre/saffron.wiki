@@ -1,0 +1,2 @@
+This resource has been funded by [Science Foundation Ireland](https://www.sfi.ie/) under Grant SFI/12/RC/2289_P2 for the Insight SFI Research Centre for Data Analytics.
+© 2020 [Data Science Institute](https://dsi.nuigalway.ie/) - [National University of Ireland Galway](https://www.nuigalway.ie/index-internal.html)
