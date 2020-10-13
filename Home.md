@@ -22,6 +22,6 @@ How to install Saffron, and run it in the Web interface or through command line
 
 Explanation of the default and advanced configuration features, available in the Web interface and through command line.
 
-## 3.  [**Saffron Approaches**](3.-Saffron-Approach)
+## 3.  [**Saffron Approaches**](3.-Saffron-Approaches)
 
 The approaches followed by the algorithms of Saffron for the term extraction, expert finding and taxonomy Construction tasks.
