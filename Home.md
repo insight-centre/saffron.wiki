@@ -14,11 +14,14 @@ There are two ways of using Saffron:
 The present Wiki describes how to install Saffron, how to use the Web interface and the different capabilities of the tool, as well as explains the vocabulary related to the domain, the approach and scientific methods it follows.
 
 
-## 1.  [**INSTALLATION AND RUNNING**](1.-Installation-and-Running)
+## 1.  [**Installation and Quick Start**](1.-Installation-and-Quick-Start)
 
+How to install Saffron, and run it in the Web interface or through command line
 
-## 2.  [**WEB INTERFACE USER MANUAL**](2.-Web-Interface-User-Manual)
+## 2.  [**Configure Saffron**](2.-Configure-Saffron)
 
+Explanation of the default and advanced configuration features, available in the Web interface and through command line.
 
-## 3.  [**SAFFRON APPROACH**](3.-Saffron-Approach)
+## 3.  [**Saffron Approaches**](3.-Saffron-Approach)
 
+The approaches followed by the algorithms of Saffron for the term extraction, expert finding and taxonomy Construction tasks.
