@@ -1,5 +1,5 @@
 
-# USER MANUAL 
+# User Manual 
 
 ## Saffron 3 - Text Analysis and Insight Tool
 
@@ -25,4 +25,4 @@ Explanation of the default and advanced configuration features, available in the
 
 ## 3.  [**Saffron Approaches**](3.-Saffron-Approaches)
 
-The approaches followed by the algorithms of Saffron for the term extraction, expert finding and taxonomy Construction tasks.
+The approaches followed by the algorithms of Saffron for the term extraction, expert finding and taxonomy extraction and knowledge graph extraction tasks.
