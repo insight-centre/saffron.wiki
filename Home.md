@@ -19,7 +19,7 @@ The present Wiki describes how to install Saffron, how to use the Web interface 
 
 How to install Saffron, and run it through the command line interface or via Docker, and visualize it in Kibana.
 
-## 2.  [**Configure Saffron**](2.-Configure-Saffron)
+## 2.  [**Configure and Run Saffron**](2.-Configure-and-Run-Saffron)
 
 Explanation of the default and advanced configuration features, available in the Web interface and through command line.
 
