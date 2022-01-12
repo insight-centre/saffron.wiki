@@ -35,6 +35,7 @@
     "topN" : 50
   },
   "taxonomy" : {
+    "returnRDF": false,
     "negSampling" : 5.0,
     "features" : null,
     "modelFile" : "${saffron.home}/models/default.json",
@@ -50,8 +51,10 @@
   "kg" : {
     "kerasModelFile" : "${saffron.home}/models/model_keras.h5",
     "bertModelFile" : "${saffron.home}/models/bert_model/",
-    "synonymyThreshold" : 0.5,
-    "meronomyThreshold" : 0.25,
-    "enableSynonymyNormalisation": true
+    "numberOfRelations" : 5,
+    "synonymyThreshold" : 0.1,
+    "meronomyThreshold" : 0.01,
+    "enableSynonymyNormalisation": true,
+    "returnRDF": false
   }
 }
