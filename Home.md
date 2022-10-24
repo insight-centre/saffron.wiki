@@ -1,7 +1,7 @@
 
 # User Manual 
 
-## Saffron 3 - Text Analysis and Insight Tool
+## Saffron 4 - Text Analysis and Insight Tool
 
 <div align="center"> <img src="images/logo.svg" alt="logo.svg" width="500"/> </div>
 
