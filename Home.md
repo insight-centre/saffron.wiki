@@ -12,7 +12,7 @@ There are two ways of using Saffron:
 - by command line, using commands described in the [README.md](https://github.com/insight-centre/saffron/blob/master/web/README.md) and the configuration formats described in [FORMATS.md](https://github.com/insight-centre/saffron/blob/master/FORMATS.md)
 
 
-The present Wiki describes how to install Saffron, how to use the Web interface and the different capabilities of the tool, as well as explains the vocabulary related to the domain, the approach and scientific methods it follows.
+The present Wiki describes how to install Saffron, how to use the Web interface and the different capabilities of the tool, as well as explains the vocabulary related to the domain, the approach and scientific methods it follows. Current version of Saffron is 4.0.
 
 
 ## 1.  [**Installation and Quick Start**](1.-Installation-and-Quick-Start)
